@@ -6,6 +6,15 @@ p {
   letter-spacing: 0.05em;
 
 }
+a {
+  text-decoration: none;
+}
+
+html {
+ 
+  font-size: clamp(16px, 1.2vw, 18px);
+}
+
 
 h1{font-size: 40px;
   font-weight: 700;
@@ -16,13 +25,6 @@ h1{font-size: 40px;
   filter: drop-shadow(0 0 12px rgba(204, 204, 255, 0.3));
 }
 
-#features h3 {
-  background-color: #232F4B;
-  color: #ffffff;
-  padding: 12px 20px;
-  border-radius: 12px;
-  display: inline-block; }
-
 
 #hello {
   background: linear-gradient(180deg, #131B3A 5%, #0B1021 100%);
@@ -31,6 +33,13 @@ h1{font-size: 40px;
   letter-spacing: 0.15em;
 }
 
+#hello h1 {
+  line-height: 1.6;
+}
+
+
+
+
 span{color:#ffffcc;}
 
 #ai-sleep{color:#ccccff}
@@ -38,8 +47,8 @@ span{color:#ffffcc;}
 
 
 header{background-color: #000033;
- padding: 16px 32px;
-height: 50px; 
+ padding: 40px 40px;
+height: 60px; 
 }
 
 .links {
@@ -53,15 +62,6 @@ height: 50px;
 
 .links a{color: #ffffff;}
 
-#hello h1 {
-  line-height: 1.6;
-}
-
-
-
-#features{background: linear-gradient(#101743,#10174381);
-padding:  10px;}
-
 
 
 body{background-color: #0F1226;
@@ -71,10 +71,34 @@ color: #ffffff;
 max-width: 1200px;
 margin: 0 auto;}
 
-.qestion_box {
-  list-style: none;
-  padding-left: 0;
+#point {
+  position: relative;
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 50px 40px;
+  background-color: #E8E8FF;
+  color: #1D2242;
+  border-radius: 50px;
 }
+
+
+
+
+#features h3 {
+  background-color: #232F4B;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  display: inline-block; }
+  
+  
+  #features{background-color: #0517577c;
+ padding: 6px 12px; 
+  border-radius: 6px;}
+
+
+
+
 
 footer {color: rgb(255, 255, 255);
  }
@@ -86,13 +110,6 @@ section{
   margin-bottom: 50px;
 }
 
-body#character {
-  background-color: #0F1226;
-  color: #ffffff;
-  font-family: sans-serif;
-  padding: 20px;
-}
-
 
 #character main {
   max-width: 700px;
@@ -100,6 +117,15 @@ body#character {
   padding: 24px;
   border-radius: 12px; 
 }
+
+
+#character body{
+  background-color: #0F1226;
+  color: #ffffff;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
 
 
 #character h4 {
@@ -182,3 +208,17 @@ ul, ol {
   line-height: 1.5;
 }
 
+
+.container{
+ display: flex;
+  justify-content: center;
+
+ gap: 12px;
+}
+
+.container img {
+  width: 200px;        
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;  
+}
